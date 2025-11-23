@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="icon" type="image/png" href="imgs/logo.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div
+        class="sidebar-fixed position-fixed top-0 start-0 end-0 bottom-0 d-flex flex-column justify-content-between align-items-center p-3 py-4 bg-white">
+        <div class="sidebar-logo">
+            <img src="imgs/logo.png" class="logo" alt="">
+        </div>
+        <div class="sidebar-btn" id="toggleBtn" data-bs-toggle="offcanvas" data-bs-target="#mySidebar"
+            aria-controls="mySidebar">
+            <i id="toggleIcon" class="fa-solid fa-bars fs-1"></i>
+        </div>
+        <div class="footer d-flex flex-column gap-2">
+            <i class="fa-solid fa-globe"></i>
+            <i class="fa-solid fa-share-nodes"></i>
+        </div>
+    </div>
+    <div class="sidebar offcanvas offcanvas-start " id="mySidebar" aria-labelledby="sidebarLabel"
+        data-bs-backdrop="false">
+        <div class="offcanvas-body d-flex p-0">
+            <div class="d-flex flex-column justify-content-between p-4">
+                <ul class="sidebar-links list-unstyled px-2 py-2">
+                    <li class="mb-3"><a class="text-white text-decoration-none" href="search.html">Search</a></li>
+                    <li class="mb-3"><a class="text-white text-decoration-none" href="categories.html">Categories</a>
+                    </li>
+                    <li class="mb-3"><a class="text-white text-decoration-none" href="area.html">Area</a></li>
+                    <li class="mb-3"><a class="text-white text-decoration-none" href="ingredients.html">Ingredients</a>
+                    </li>
+                    <li class="mb-3"><a class="text-white text-decoration-none" href="contactus.html">Contact Us</a>
+                    </li>
+                </ul>
+                <div class="footer text-white">
+                    <div class="footer-icons">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <p class="fs-6">Copyright Â© 2019 All Rights Reserved.</p>
+                </div>
+            </div>
+            <div class="sidebar-fixed d-flex flex-column justify-content-between align-items-center p-3 py-4 bg-white">
+                <div class="sidebar-logo">
+                    <img src="imgs/logo.png" class="logo" alt="">
+                </div>
+                <div class="sidebar-btn" id="toggleBtn" data-bs-toggle="offcanvas" data-bs-target="#mySidebar"
+                    aria-controls="mySidebar">
+                    <i id="toggleIcon" class="fa-solid fa-xmark fs-1"></i>
+                </div>
+                <div class="footer d-flex flex-column gap-2">
+                    <i class="fa-solid fa-globe"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="vh-100 d-flex justify-content-center align-items-center flex-column gap-3">
+        <form class="container-lg d-flex flex-column justify-content-center align-items-center flex-md-row gap-3 w-100">
+            <div class="d-flex flex-column gap-3 w-50">
+                <input id="nameInput" type="text" class="form-control bg-white" placeholder="Enter Your Name">
+                <p id="nameMsg" class="text-danger d-none">
+                    Name must contain at least 3 letters and only letters or spaces are allowed
+                </p>
+
+                <input id="emailInput" type="email" class="form-control bg-white" placeholder="Enter Your Email">
+                <p id="emailMsg" class="text-danger d-none">
+                    Please enter a valid email address (e.g., example@domain.com)
+                </p>
+                <input id="phoneInput" type="text" class="form-control bg-white" placeholder="Enter Your Phone">
+                <p id="phoneMsg" class="text-danger d-none">
+                    Phone number must be 11 digits and start with 010, 011, 012, or 015
+                </p>
+            </div>
+            <div class="d-flex flex-column gap-3 w-50">
+                <input id="ageInput" type="text" class="form-control bg-white" placeholder="Enter Your Age">
+                <p id="ageMsg" class="text-danger d-none">
+                    Age must be a number between 1 and 100
+                </p>
+                <input id="passInput" type="password" class="form-control bg-white" placeholder="Enter Your Password">
+                <p id="passMsg" class="text-danger d-none">
+                    Password must be at least 8 characters long and contain both letters and numbers
+                </p>
+                <input id="repassInput" type="password" class="form-control bg-white" placeholder="Re-enter Password">
+                <p id="repassMsg" class="text-danger d-none">
+                    Passwords do not match or the password is too weak
+                </p>
+            </div>
+        </form>
+        <button id="submitBtn" type="button" class="btn btn-outline-danger" disabled>Submit</button>
+    </div>
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/contactus.js"></script>
+</body>
+
+</html>
